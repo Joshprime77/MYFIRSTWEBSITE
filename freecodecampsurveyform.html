@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="" href="">
+    <style>
+        body{
+            margin: 20px 30px;
+            background-color: rgba(147, 112, 216, 0.306);
+        }
+        fieldset{
+            padding: 40px;
+            border-radius:  20px; 
+            margin: auto;
+            width: 50%;
+            line-height: 2.5;
+        }
+       h1{
+        text-align: center;
+       }
+       p{
+        text-align: center;
+       }
+    </style>
+</head>
+<body>
+    <form>
+    <h1>freecodecamp survey form</h1>
+    <p><strong>Thank you for taking the time to help us improve the platform</strong></p>
+    <p id="description">fill out the form to request more information.</p>
+    <fieldset style="background-color: mediumslateblue">
+        <label for="nameA">Name</label><br>
+        <input type="text" placeholder="Enter your name" id="nameA" size="80">
+        <br>
+        <label for="nameb">E-mail</label><br>
+<input type="text" placeholder="Enter your email" id="nameb" size="80">
+<br>
+<label for="namec">Age(Optional)</label><br>
+<input type="number" placeholder="Age" id="namec"  min="19" max="99">
+<br>
+<label for="named">Which option best describes your current
+    role?</label><br>
+    <select name="opt" id="opt">
+     <option value="">select current role</option>
+     <option value="">student</option>
+     <option value="">Full time job</option>
+     <option value="">Full time learner</option>
+     <option value="">prefer not to say</option>
+     <option value="">others</option>
+    </select><br>
+    <br>
+<div class="op">
+<label for="">Would you recommend freeCodeCamp role?</label>
+<br>
+<input type="radio" name="joshua" id="namej">
+<label for="namej">Definitely</label><br>
+<input type="radio" name="joshua" id="namep">
+<label for="namep">Maybe</label><br>
+<input type="radio" name="joshua" id="nameq">
+<label for="nameq">Not sure</label><br>
+<br>
+</div>
+<div class="op">
+<label for="nameu">What is your favourite feature of freeCodeCamp</label><br>
+<select name="nameu" id="nameu" width="20">
+    <option value="">select option</option>
+    <option value="">challenges</option>
+    <option value="">projects</option>
+    <option value="">community</option>
+    <option value="">open source</option>
+</select><br>
+<br>
+</div>
+    <div class="op">
+    <label for="">What would you like to see improved? (Check all that apply)</label>
+    <br>
+    <input type="checkbox" name="chim" id="name-a">
+    <label for="name-a">front-end project</label>
+    <br>
+    <input type="checkbox" name="chim" id="name-b">
+    <label for="name-b">back-end project</label>
+    <br>
+    <input type="checkbox" name="chim" id="name-c">
+    <label for="name-c">Data visualization</label>
+    <br>
+    <input type="checkbox" name="chim" id="name-d">
+    <label for="name-d">challenges</label>
+    <br>
+    <input type="checkbox" name="chim" id="name-e">
+    <label for="name-e">open source community</label>
+    <br>
+    <input type="checkbox" name="chim" id="name-f">
+    <label for="name-f">Glitter help room</label>
+    <br>
+    <input type="checkbox" name="chim" id="name-g">
+    <label for="name-g">videos</label>
+    <br>
+    <input type="checkbox" name="chim" id="name-h">
+    <label for="name-h">city meetup</label>
+    <br>
+    <input type="checkbox" name="chim" id="name-i">
+    <label for="name-i">wiki</label>
+    <br>
+    <input type="checkbox" name="chim" id="name-k">
+    <label for="name-k">back-end project</label>
+    <br>
+    <input type="checkbox" name="chim" id="name-L">
+    <label for="name-L">Forum</label>
+    <br>
+    <input type="checkbox" name="chim" id="name-m">
+    <label for="name-m">Additional courses</label>
+    <br>
+</div>
+    <div class="op">
+    <label for="text">any comment or suggestions</label>
+    <br>
+    <textarea name="text" id="text" cols="80" rows="10">Enter your comment here...</textarea>
+    </div>
+    <br>
+    <div class="t">
+        <input type="submit" size="85">
+    </div>
+</fieldset>
+    </form>
+</body>
+</html>
